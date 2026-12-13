@@ -1,0 +1,47 @@
+
+/* Website color palette */
+
+:root {
+    --primary: #800000;
+    --background: #171717;
+    --surface: #242424;
+    --text: #ffffff;
+    --muted: #cccccc;
+}
+
+/* Global settings */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: var(--primary);
+    padding: 25px;
+    text-align: center;
+}
+
+main {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 48px);
+}
+
+a {
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
